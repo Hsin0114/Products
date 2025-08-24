@@ -1,0 +1,75 @@
+.breadcrumb-link{
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.breadcrumb-separate{
+    display: block;
+    font-weight: 700px;
+    line-height: 1.5;
+}
+
+
+/* 產品圖片 */
+.product-row{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: -4px;
+    margin-right: -4px;
+}
+
+.product-column{
+    width: calc(100% / 12 * 6);
+    padding-right: 4px;
+    padding-left: 4px;
+}
+
+.del-price{
+    font-size: 14px;
+    font-weight: 400;
+    padding-left: 8px;
+}
+
+/* 產品顏色 */
+.product-color{
+    width: 64px;
+    text-align: center;
+    color: #ADB5BD;
+}
+
+/* 產品尺寸 */
+.btn-product-size{
+    border: 1px solid #DEE2E6;
+    width: 160px;
+}
+
+.btn-product-size.active,
+.btn-product-size:hover{
+    border-color: #212529;
+}
+
+
+.product-action{
+    display: flex;
+    gap: 8px;
+}
+
+.product-action .btn{
+    width: 50%;
+}
+
+.product-action .bi{
+    padding-right: 8px;
+}
+
+.product-info-title{
+    font-weight: 500;
+}
+
+.product-info-item{
+    border-bottom: 1px solid #DEE2E6;
+}
+
+.product-info-item p{
+    color: #6C757D;
+}
